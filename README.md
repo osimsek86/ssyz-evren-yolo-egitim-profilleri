@@ -1,6 +1,6 @@
-# evren-yolo-egitim-profilleri
+# yunus-yolo-egitimi
 
-[![CI](https://github.com/osimsek86/evren-yolo-egitim-profilleri/actions/workflows/ci.yml/badge.svg)](https://github.com/osimsek86/evren-yolo-egitim-profilleri/actions/workflows/ci.yml)
+[![CI](https://github.com/osimsek86/yunus-yolo-egitimi/actions/workflows/ci.yml/badge.svg)](https://github.com/osimsek86/yunus-yolo-egitimi/actions/workflows/ci.yml)
 
 Farklı görsel alanlara (trafik levhaları, İHA/hava görüntüleri, tıbbi radyoloji, endüstriyel İSG/KKD) özel **`YOLO26` & `YOLO11` YAML eğitim profilleri** ve eğitim öncesi veri seti doğrulama (`preflight`) kütüphanesi.
 
@@ -14,8 +14,8 @@ Farklı görsel alanlara (trafik levhaları, İHA/hava görüntüleri, tıbbi ra
 ## Kurulum ve Testler
 
 ```bash
-git clone https://github.com/osimsek86/evren-yolo-egitim-profilleri.git
-cd evren-yolo-egitim-profilleri
+git clone https://github.com/osimsek86/yunus-yolo-egitimi.git
+cd yunus-yolo-egitimi
 pip install -e .
 pytest -v
 ```
